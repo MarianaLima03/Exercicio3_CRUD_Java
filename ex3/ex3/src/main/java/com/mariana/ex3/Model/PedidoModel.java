@@ -20,6 +20,9 @@ public class PedidoModel {
     @Column(name = "STATUS")
     private String status;
 
+    public PedidoModel() {
+    }
+
     public Long getId() {
         return id;
     }
